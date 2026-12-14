@@ -1,0 +1,14 @@
+# COSC329 Study Scheduler
+
+### API usage
+follow the guide below: 
+https://developers.google.com/workspace/calendar/api/quickstart/python
+
+
+### Running the program
+python3 ui.py
+
+### Running the tests
+python3 run_tests.py
+
+as of this commit, calendar API may be a little bit broken
