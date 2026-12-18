@@ -1,7 +1,7 @@
 # COSC329 Study Scheduler
 
 ### API usage
-follow the guide below: 
+if the Google Calendar API is not working, it may be required to set up a new project on your own Google account. Please see the guide below on how to do this:
 https://developers.google.com/workspace/calendar/api/quickstart/python
 
 
@@ -10,5 +10,3 @@ python3 ui.py
 
 ### Running the tests
 python3 run_tests.py
-
-as of this commit, calendar API may be a little bit broken
